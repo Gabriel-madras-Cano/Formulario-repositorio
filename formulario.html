@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--link rel="stylesheet" href="CSS/estilos2.css"-->
+    <link rel="stylesheet" href="CSSyJS/estilos1.css">
+    <title>Formulario</title>
+</head>
+<body>
+        <div class="formularioPrincipal no_margin no_padding">
+            <div class="blanco">
+                <form class="formulario">
+                    <div class="encabezado">
+                         <h2>Formulario de Datos Personales</h2>
+                    </div>
+        
+                <div class="campo">
+                    <label class="campo_Label" for="nombre">Nombre:</label>
+                    <input class="campo_input" type="text" placeholder="Nombre" 
+                    id="nombre" required minlength="3" maxlength="30" pattern="[A-Za-z]+"  title="Complete correctamente este campo">
+                </div>
+           
+                <div class="campo">
+                    <label class="campo_Label" for="apellido" required>Apellido:</label>
+                    <input class="campo_input" type="text" placeholder="Apellido" 
+                    id="apellido" required minlength="3" maxlength="30" pattern="[A-Za-z]+" title="Complete correctamente este campo">
+                </div>
+
+                <div class="campo">
+                    <label class="campo_Label" for="mail">Email:</label>
+                    <input class="campo_input" type="email" 
+                    placeholder="Correo Electrónico" id="mail" pattern="[a-zA-Z0-9]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}" required>
+                </div>
+
+                <div class="campo">
+                    <label class="campo_Label" for="fecha">Fecha de Nacimiento:</label>
+                    <input class="campo_input" type="date" id="fecha" required max="2007-12-31">
+                </div>
+
+                <div class="campo">
+                    <label class="campo_Label" for="pais">País de Residencia:</label>
+                    <select class="campo_input" name="paisDeResidencia" id="pais" required>
+                        <option value="ar">Argentina</option> <!--Valor por defecto de la selección-->
+                        <option value="br">Brasil</option>
+                        <option value="cl">Chile</option>
+                        <option value="mx">México</option>
+                        <option value="us">Estados Unidos</option>
+                        <option value="es">España</option>
+                        <option value="py">Paraguay</option>
+                        <option value="pe">Perú</option>
+                    </select>
+                </div>
+
+            <!-- botón del formulario-->
+            
+                <div class="posicion_boton">
+                     <input  class="boton boton_formulario" type="submit" value="Enviar" >
+                </div>
+            </form>
+        <!-- Fin del formulario -->
+         <!-- Boton de Alto Contraste -->
+            <div class="posicion_boton">
+                <input class="boton boton_cambiar_estilo" type="button" value="Cambiar Estilo del Formulario">    
+            </div>
+        <!-- Fin del botón de alto contraste -->
+        </div>
+        <script src="CSSyJS/add.js"></script>
+</body>
+</html>

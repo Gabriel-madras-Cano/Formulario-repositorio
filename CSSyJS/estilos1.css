@@ -1,0 +1,184 @@
+/* --Estilo 1-- */
+
+
+/*CSS Globales*/
+html{
+    box-sizing: border-box;
+    font-size: 62.5%;
+}
+
+body{
+    font-size: 1.6rem;
+    line-height: 2;
+}
+/*fin de la CSS Globales*/
+
+/*Estilos del Formulario 1*/
+.no_margin{
+    margin: 0;
+}
+.no_padding{
+    padding: 0;
+}
+.blanco{
+    background-color: #ffffff;
+}
+.formularioPrincipal {
+    border: none;
+    -webkit-box-shadow: 0px 0px 11px -1px rgba(0,0,0,0.89); 
+    box-shadow: 0px 0px 11px -1px rgba(0,0,0,0.89);
+    background-color: #e1e1e1;
+    margin: 0 auto;
+    padding: 0.8rem 2.5rem;
+    max-width: 80%;
+}
+
+.formulario{
+    margin: 0.5rem 1rem;
+    padding: 1rem;
+    border-radius: 0.6rem;
+    background-color: #ffffff;
+}
+.encabezado{
+    font-size: 2.4rem;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.campo{
+    display: flex;
+    margin-bottom: 2rem;
+    align-content: center;
+}
+.campo_Label{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    font-size: 1.7rem;
+    flex: 0 0 9rem;
+    padding-right: 4rem;
+}
+.campo_input{
+    flex: 1;
+    border: 1px solid #d4c8c8;
+    border-radius: 0.4rem;
+}
+
+/* fin de estilos para el formulario */
+
+/*Estilos del Botón*/
+.boton:hover{
+    cursor: pointer;
+}
+.boton{
+    border: none;
+    margin-bottom: 2rem;
+}
+.posicion_boton{
+    text-align: center;
+}
+.boton_formulario{
+    background-color: rgb(38, 87, 194);
+    font-size: 1.6rem;
+    font-weight: bold;
+    color: #ffffff;
+    border-radius: 0.3rem;
+    padding: 1.2rem 2.2rem;
+}
+.boton_formulario:hover{
+    background-color: rgb(0, 0, 211);
+}
+.boton_cambiar_estilo{
+    background-color: #626161e1;
+    font-size: 1.6rem;
+    font-weight: bold;
+    color: #ffffff;
+    border-radius: 0.3rem;
+    padding: 1.2rem 2.2rem;
+}
+.boton_cambiar_estilo:hover{
+    background-color: rgb(86, 86, 86);
+}
+
+/*fin de estilos del botón*/
+
+ /*Cambio de estilo del formulario*/
+
+ body.active {
+
+/*cambio de estilo del formulario*/
+
+    .formularioPrincipal{
+        text-align: center;
+        background-color: rgb(24, 22, 22);
+        border-radius: 0.5rem;
+        margin: 0 auto;
+        padding: 1rem 4rem;
+        max-width: 80%;
+    }
+    .blanco{
+        background-color: rgb(24, 22, 22);
+    }
+    .formulario{
+        background-color: rgb(24, 22, 22);
+    }
+    .encabezado{
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        color: orange;
+        font-size: 2.8rem;
+        text-align: center;
+    }
+
+    .campo{
+        display: flex;
+        margin-bottom: 2rem;
+        align-content: center;
+    }
+
+    .campo_Label{
+        color: orange;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-weight: bold;
+        font-size: 1.9rem;
+        flex: 0 0 9rem;
+        padding-right: 4rem;
+    }
+
+    .campo_input{
+        flex: 1;
+        border: 1px solid #d4c8c8;
+        border-radius: 0.4rem;
+    }
+/*fin de estilo del formulario*/
+
+/*estilo del botón*/
+
+    .posicion_boton{
+        text-align: center;
+        margin-bottom: 1rem;
+    }
+
+    .boton_formulario{
+        background-color: orange;
+        font-weight: bold;
+        font-size: 1.5rem;
+        color: #ffffff;
+        border-radius: 0.3rem;
+        padding: 1.5rem 2.5rem;
+    }
+    .boton_cambiar_estilo{
+        background-color: orange;
+        font-weight: bold;
+        font-size: 1.5rem;
+        color: #ffffff;
+        border-radius: 0.3rem;
+        padding: 1.5rem 2.5rem;
+    }
+
+        .boton:hover{
+        cursor: pointer;
+        background-color: rgb(255, 111, 0);
+    }
+    
+/*fin de los estilos del botón*/
+ }
+
+ /*fin del estilo de alto contraste del formulario*/
